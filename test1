@@ -1,1 +1,2 @@
-Stage:echo(testtest)
+Stage:Checkout
+Stage:Echo(test)
